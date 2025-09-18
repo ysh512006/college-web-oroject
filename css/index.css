@@ -1,0 +1,37 @@
+  body {
+      font-family: 'Tahoma', sans-serif;
+      padding-top: 70px;
+    }
+    .navbar { background: #222; }
+    .navbar a { color: white !important; font-weight: 500; }
+    .navbar a:hover { color: #f39c12 !important; }
+    .intro { padding: 40px 20px; text-align: center; }
+    .intro h2 { font-weight: bold; margin-bottom: 15px; color: #333; }
+    .intro p { font-size: 18px; color: #555; }
+    footer { background: #222; color: white; padding: 20px 0; text-align: center; margin-top: 40px; }
+    
+    /* Flexbox للخدمات */
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px 20px;
+    }
+    .service-card {
+      flex: 1;
+      min-width: 250px;
+      max-width: 300px;
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    
+    @media (max-width: 768px) {
+      .intro p { font-size: 16px; }
+      .services {
+        flex-direction: column;
+        align-items: center;
+      }
+    }

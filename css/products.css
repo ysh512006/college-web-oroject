@@ -1,0 +1,9 @@
+    body { font-family: 'Tahoma'; padding-top: 70px; }
+    .navbar { background: #222; }
+    .navbar a { color: white !important; }
+    .navbar a:hover { color: #f39c12 !important; }
+    .product-card { border: 1px solid #ddd; border-radius: 8px; overflow: hidden; transition: transform .3s; }
+    .product-card:hover { transform: translateY(-5px); }
+    .product-card img { height: 250px; object-fit: cover; }
+    footer { background: #222; color: white; padding: 20px; text-align: center; margin-top: 40px; }
+    @media (max-width: 768px){ .product-card img { height: 200px; } }
